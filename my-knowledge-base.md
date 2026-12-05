@@ -1,11 +1,36 @@
 * just do it
 * moto: learn -> make -> earn -> learn
+* [[now]]
 * [[next]]
 * core
+	* wealth
+		fitness
+			do yoga, strength exercise, walking
+		spiritual
+			learn language - sanskrit, telugu, english
+			practice hindu religion
+		[[finance]]
 	* [[academic]]
 	* [[arts]]
-	* [[automation]]
-	* [[wealth]]
+	* automation
+		*  hardware
+			* robots (engineering)
+			* manufacturing
+				* [[cnc]]
+			* clothes
+				* hyperstudios.us
+		* software
+			* [[programming]]
+		* ai
+			* math
+			* software
+* office
+	* zero inbox
+		* working folder
+			* pending from my side
+			* reply awaited from others
+		* filing folders
+	* umcd
+		* [[allocated code roll back]]
 * [[schedule]]
 * [[resources]]
-* [[official]]
