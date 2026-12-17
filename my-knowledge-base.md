@@ -30,6 +30,8 @@
 			* pending from my side
 			* reply awaited from others
 		* filing folders
+		* clean 10 mails a day
+			* Spam Quarantine Notification
 	* umcd
 		* [[allocated code roll back]]
 * [[schedule]]
