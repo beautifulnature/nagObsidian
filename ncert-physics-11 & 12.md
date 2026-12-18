@@ -2,25 +2,25 @@
 
 # 11-part 1
 - [ ] [[index-1]]
-- [ ] [[chapter 1 physical world]]
-- [ ] [[chapter 2 units and measurements]]
+- [ ] [[chapter 1 physical world]] 📅 2026-12-25
+- [ ] [[chapter 2 units and measurements]] 📅 2026-12-26
 - [x] [[chapter 3 motion in a straight line]] ✅ 2026-12-17
 - [x] [[chapter 4 motion in a plane]] ✅ 2026-12-18
-- [ ] [[chapter 5 laws of motion]]
-- [ ] [[chapter 6 work energy and power]]
+- [ ] [[chapter 5 laws of motion]] 📅 2026-12-19 
+- [ ] [[chapter 6 work energy and power]] 📅 2026-12-19 
 - [ ] [[chapter 7 system of particles and rotational motion]]
-- [ ] [[Chapter 8 Gravitation]]
+- [ ] [[Chapter 8 Gravitation]] 📅 2026-12-20 
 - [ ] [[Appendices]]
 - [ ] [[Answers-p1]]
 # 11-part 2
 - [ ] [[index-2]]
-- [ ] [[Chapter 9 Mechanical Properties of Solids]]
-- [ ] [[Chapter 10 Mechanical Properties of Fluids]]
-- [ ] [[Chapter 11 Thermal properties of matter]]
-- [ ] [[Chapter 12 Thermodynamics]]
-- [ ] [[Chapter 13 Kinetic Theory]]
-- [ ] [[Chapter 14 Oscillations]]
-- [ ] [[Chapter 15 Waves]]
+- [ ] [[Chapter 9 Mechanical Properties of Solids]] 📅 2026-12-19 
+- [ ] [[Chapter 10 Mechanical Properties of Fluids]] 📅 2026-12-19 
+- [ ] [[Chapter 11 Thermal properties of matter]] 📅 2026-12-21 
+- [ ] [[Chapter 12 Thermodynamics]] 📅 2026-12-19 
+- [ ] [[Chapter 13 Kinetic Theory]] 📅 2026-12-22 
+- [ ] [[Chapter 14 Oscillations]] 📅 2026-12-23
+- [ ] [[Chapter 15 Waves]] 📅 2026-12-24
 - [ ] [[Answers-p2]]
 ## ncert-physics-12
 # 12-part 1
