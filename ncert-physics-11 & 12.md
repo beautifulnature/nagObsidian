@@ -5,7 +5,7 @@
 - [ ] [[chapter 1 physical world]]
 - [ ] [[chapter 2 units and measurements]]
 - [x] [[chapter 3 motion in a straight line]] ✅ 2026-12-17
-- [ ] [[chapter 4 motion in a plane]]
+- [x] [[chapter 4 motion in a plane]] ✅ 2026-12-18
 - [ ] [[chapter 5 laws of motion]]
 - [ ] [[chapter 6 work energy and power]]
 - [ ] [[chapter 7 system of particles and rotational motion]]
