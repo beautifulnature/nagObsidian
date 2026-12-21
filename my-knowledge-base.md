@@ -34,5 +34,6 @@
 			* Spam Quarantine Notification
 	* umcd
 		* [[allocated code roll back]]
+		* [[checking RD Spec No any where in MCD25]]
 * [[schedule]]
 * [[resources]]
