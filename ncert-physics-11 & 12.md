@@ -6,9 +6,9 @@
 - [ ] [[chapter 2 units and measurements]] 📅 2026-12-26
 - [x] [[chapter 3 motion in a straight line]] ✅ 2026-12-17
 - [x] [[chapter 4 motion in a plane]] ✅ 2026-12-18
-- [ ] [[chapter 5 laws of motion]] 📅 2026-12-19 
+- [x] [[chapter 5 laws of motion]] 📅 2026-12-19 ✅ 2026-12-21
 - [ ] [[chapter 6 work energy and power]] 📅 2026-12-19 
-- [ ] [[chapter 7 system of particles and rotational motion]]
+- [ ] [[chapter 7 system of particles and rotational motion]] 📅 2026-12-19
 - [ ] [[Chapter 8 Gravitation]] 📅 2026-12-20 
 - [ ] [[Appendices]]
 - [ ] [[Answers-p1]]
@@ -17,7 +17,7 @@
 - [ ] [[Chapter 9 Mechanical Properties of Solids]] 📅 2026-12-19 
 - [ ] [[Chapter 10 Mechanical Properties of Fluids]] 📅 2026-12-19 
 - [ ] [[Chapter 11 Thermal properties of matter]] 📅 2026-12-21 
-- [ ] [[Chapter 12 Thermodynamics]] 📅 2026-12-19 
+- [ ] [[Chapter 12 Thermodynamics]] 📅 2026-12-21
 - [ ] [[Chapter 13 Kinetic Theory]] 📅 2026-12-22 
 - [ ] [[Chapter 14 Oscillations]] 📅 2026-12-23
 - [ ] [[Chapter 15 Waves]] 📅 2026-12-24
