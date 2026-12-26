@@ -35,5 +35,12 @@
 	* umcd
 		* [[allocated code roll back]]
 		* [[checking RD Spec No any where in MCD25]]
+	* ms word macros and windows scripts
+		* ms word macros
+			* [[RestrictToTrackedChanges]] Ctrl + RE
+			* [[RemoveEditingPassword_Fixed]] Ctrl + EE
+			* [[ReProtectAndExportPdf_FixedPassword]] Ctrl + DX
+		* windows shell and batch scripts
+			* [[Attach-Docx.ps1]]
 * [[schedule]]
 * [[resources]]
