@@ -5,8 +5,8 @@
 - [x] linear momentum of a system of particles ✅ 2026-12-26
 - [x] vector product of 2 vectors ✅ 2026-12-26
 - [x] angular velocity and its relation with linear velocity ✅ 2026-12-26
-- [ ] torque and angular momentum
-- [ ] equilibrium of a rigid body
+- [x] torque and angular momentum ✅ 2026-12-29
+- [x] equilibrium of a rigid body ✅ 2026-12-29
 - [ ] moment of inertia
 - [ ] theorems of perpendicular and parallel axes
 - [ ] kinematics of rotational motion about a fixed axis
