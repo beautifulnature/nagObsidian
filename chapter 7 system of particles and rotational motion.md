@@ -7,12 +7,12 @@
 - [x] angular velocity and its relation with linear velocity ✅ 2026-12-26
 - [x] torque and angular momentum ✅ 2026-12-29
 - [x] equilibrium of a rigid body ✅ 2026-12-29
-- [ ] moment of inertia
-- [ ] theorems of perpendicular and parallel axes
-- [ ] kinematics of rotational motion about a fixed axis
-- [ ] dynamics of rotational motion about a fixed axis
-- [ ] angular momentum in case of rotation about a fixed axis
-- [ ] rolling motion
+- [x] moment of inertia ✅ 2027-01-02
+- [x] theorems of perpendicular and parallel axes ✅ 2027-01-02
+- [x] kinematics of rotational motion about a fixed axis ✅ 2027-01-02
+- [x] dynamics of rotational motion about a fixed axis ✅ 2027-01-02
+- [x] angular momentum in case of rotation about a fixed axis ✅ 2027-01-02
+- [x] rolling motion ✅ 2027-01-02
 # summary
 # points to ponder
 # exercises
