@@ -2,8 +2,8 @@
 
 # 11-part 1
 - [ ] [[index-1]]
-- [ ] [[chapter 1 physical world]] 📅 2027-01-03 
-- [ ] [[chapter 2 units and measurements]] 📅 2027-01-03
+- [ ] [[chapter 1 physical world]] 📅 2027-01-02
+- [ ] [[chapter 2 units and measurements]] 📅 2027-01-02
 - [x] [[chapter 3 motion in a straight line]] ✅ 2026-12-17
 - [x] [[chapter 4 motion in a plane]] ✅ 2026-12-18
 - [x] [[chapter 5 laws of motion]] 📅 2026-12-19 ✅ 2026-12-21
